@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102d26">
+  <title>Sign in · Bank Management System</title>
+  <style>
+    :root{--forest:#153b31;--forest2:#1c5142;--lime:#d9f2a4;--ink:#182720;--muted:#78877f;--line:#e5ebe6;--paper:#f5f7f4}
+    *{box-sizing:border-box}body{margin:0;min-height:100vh;background:var(--paper);color:var(--ink);font-family:Inter,"Segoe UI",Arial,sans-serif;display:grid;place-items:center;padding:28px}
+    .layout{width:min(100%,1000px);min-height:590px;background:white;border:1px solid #e8ede8;border-radius:20px;overflow:hidden;display:grid;grid-template-columns:1fr 1fr;box-shadow:0 24px 70px #193c2a12}
+    .welcome{background:var(--forest);color:white;padding:44px;position:relative;overflow:hidden;display:flex;flex-direction:column}.welcome:before,.welcome:after{content:"";position:absolute;border:1px solid #ffffff16;border-radius:50%;width:400px;height:400px;right:-180px;bottom:-180px}.welcome:after{width:290px;height:290px;right:-125px;bottom:-125px}
+    .brand{display:flex;align-items:center;gap:11px;font-size:15px;font-weight:700;letter-spacing:.1px}.brandmark{height:36px;width:36px;display:grid;place-items:center;border-radius:11px;background:var(--lime);color:var(--forest);font-weight:800;font-size:18px}.brand small{display:block;font-size:10px;color:#b6ccc1;font-weight:500;margin-top:3px;letter-spacing:.5px}
+    .welcome-copy{margin:auto 0;max-width:370px;position:relative;z-index:1}.eyebrow{font-size:10px;letter-spacing:1.7px;color:#b6d9a3;font-weight:700;text-transform:uppercase}.welcome h1{font-size:35px;line-height:1.16;letter-spacing:-1px;margin:14px 0}.welcome-copy p{font-size:14px;line-height:1.8;color:#c0d1c9;margin:0}.features{display:grid;gap:13px;margin-top:29px}.feature{display:flex;align-items:center;gap:10px;color:#dfebe4;font-size:12px}.check{height:20px;width:20px;display:grid;place-items:center;border-radius:50%;background:#ffffff16;color:var(--lime);font-size:11px}.welcome-foot{font-size:10px;color:#a6bdb2;position:relative;z-index:1}
+    .formside{padding:55px 56px;display:flex;flex-direction:column;justify-content:center}.formside h2{font-size:26px;letter-spacing:-.6px;margin:0 0 8px}.sub{font-size:13px;color:var(--muted);margin:0 0 30px}.field{margin:17px 0}.field label{font-size:11px;font-weight:700;display:block;margin-bottom:8px;color:#34443b}.field input{width:100%;height:46px;border:1px solid var(--line);border-radius:8px;padding:0 13px;color:var(--ink);font:14px "Segoe UI",Arial,sans-serif;outline:none;background:#fff}.field input:focus{border-color:#52836e;box-shadow:0 0 0 3px #205c4514}.password-wrap{position:relative}.password-wrap input{padding-right:58px}.show{position:absolute;right:10px;top:50%;transform:translateY(-50%);border:0;background:none;color:#61746a;font-size:11px;font-weight:600;cursor:pointer}.row{display:flex;justify-content:space-between;align-items:center;margin:4px 0 22px;font-size:11px;color:var(--muted)}.remember{display:flex;gap:7px;align-items:center}.remember input{accent-color:var(--forest)}.link{color:var(--forest2);font-weight:700;text-decoration:none}.submit{width:100%;height:47px;border:0;border-radius:8px;background:var(--forest);color:white;font:700 13px "Segoe UI",Arial,sans-serif;cursor:pointer;transition:.18s}.submit:hover{background:var(--forest2);transform:translateY(-1px)}.notice{margin-top:22px;padding:11px 12px;border-radius:7px;background:#f3f6f3;color:#77847c;font-size:10px;line-height:1.6}.copyright{text-align:center;font-size:10px;color:#a0aaa3;margin-top:30px}
+    #message{min-height:17px;margin:12px 0 0;font-size:12px;color:#a55540;text-align:center}.toast{position:fixed;bottom:24px;left:50%;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:#203e31;color:white;padding:12px 18px;border-radius:8px;font-size:12px;transition:.2s}.toast.on{opacity:1;transform:translate(-50%,0)}
+    @media(max-width:720px){body{padding:12px}.layout{grid-template-columns:1fr;max-width:460px;min-height:0}.welcome{padding:25px 27px;min-height:245px}.welcome-copy{margin:36px 0 22px}.welcome h1{font-size:27px}.features,.welcome-foot{display:none}.formside{padding:30px 27px 26px}.sub{margin-bottom:22px}.copyright{margin-top:22px}}
+  </style>
+</head>
+<body>
+  <main class="layout">
+    <section class="welcome" aria-label="Bank portal introduction">
+      <div class="brand"><span class="brandmark">B</span><span>Bank Management System<small>ADMINISTRATION PORTAL</small></span></div>
+      <div class="welcome-copy"><div class="eyebrow">WELCOME BACK</div><h1>Banking operations, made clear.</h1><p>Sign in to manage customer records, accounts, deposits, withdrawals, and branch reports.</p>
+        <div class="features"><div class="feature"><span class="check">✓</span>Customer and account management</div><div class="feature"><span class="check">✓</span>Transaction history and reports</div><div class="feature"><span class="check">✓</span>Designed for a classroom project</div></div>
+      </div>
+      <div class="welcome-foot">BANK MANAGEMENT SYSTEM · STUDENT PROJECT</div>
+    </section>
+    <section class="formside" aria-labelledby="signin-title">
+      <h2 id="signin-title">Sign in</h2><p class="sub">Enter your administrator details to continue.</p>
+      <form id="login-form">
+        <div class="field"><label for="email">EMAIL ADDRESS</label><input id="email" name="email" type="email" placeholder="admin@example.com" autocomplete="username" required></div>
+        <div class="field"><label for="password">PASSWORD</label><div class="password-wrap"><input id="password" name="password" type="password" placeholder="Enter your password" autocomplete="current-password" required><button class="show" id="toggle" type="button">Show</button></div></div>
+        <div class="row"><label class="remember"><input type="checkbox" name="remember"> Remember me</label><a class="link" href="#help" id="help-link">Need help?</a></div>
+        <button class="submit" type="submit">Sign in to dashboard</button><p id="message" aria-live="polite"></p>
+      </form>
+      <div class="notice"><b>Project preview:</b> This page is a standalone sign-in design. Authentication is not connected; do not enter a real password.</div>
+      <div class="copyright">© 2026 Bank Management System · Academic project</div>
+    </section>
+  </main>
+  <div class="toast" id="toast" role="status"></div>
+  <script>
+    const password=document.querySelector('#password'),toggle=document.querySelector('#toggle'),message=document.querySelector('#message'),toast=document.querySelector('#toast');
+    toggle.addEventListener('click',()=>{const show=password.type==='password';password.type=show?'text':'password';toggle.textContent=show?'Hide':'Show'});
+    document.querySelector('#login-form').addEventListener('submit',event=>{event.preventDefault();message.textContent='Sign-in is a visual demo; authentication is not connected.'});
+    document.querySelector('#help-link').addEventListener('click',event=>{event.preventDefault();toast.textContent='For this project preview, sign-in is not connected.';toast.classList.add('on');setTimeout(()=>toast.classList.remove('on'),2600)});
+  </script>
+</body>
+</html>
+
