@@ -750,3 +750,6 @@ form p {
   }
 }
 
+
+/* Keep the classroom demo to the two agreed screens. */
+nav button:not(:first-child), .link { display: none !important; }
